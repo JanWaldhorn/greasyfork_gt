@@ -8,8 +8,8 @@
 // @homepageURL  https://github.com/JanWaldhorn/greasyfork_gt
 // @supportURL   https://github.com/JanWaldhorn/greasyfork_gt/issues
 // @match        https://www.goettinger-tageblatt.de/*
-// @downloadURL  https://raw.githubusercontent.com/JanWaldhorn/greasyfork_gt/main/gt-unblocker.user.js
-// @updateURL    https://raw.githubusercontent.com/JanWaldhorn/greasyfork_gt/main/gt-unblocker.user.js
+// @downloadURL  https://raw.githubusercontent.com/JanWaldhorn/greasyfork_gt/refs/heads/main/gt-unblocker.user.js
+// @updateURL    https://raw.githubusercontent.com/JanWaldhorn/greasyfork_gt/refs/heads/main/gt-unblocker.user.js
 // @grant        GM_addStyle
 // @run-at       document-end
 // ==/UserScript==

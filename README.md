@@ -34,7 +34,7 @@ GT embeds the full article as JSON in the page (`#fusion-metadata` / `Fusion.glo
 You can also install by opening the raw file URL in a browser with Violentmonkey installed:
 
 ```
-https://raw.githubusercontent.com/JanWaldhorn/greasyfork_gt/main/gt-unblocker.user.js
+https://raw.githubusercontent.com/JanWaldhorn/greasyfork_gt/refs/heads/main/gt-unblocker.user.js
 ```
 
 Alternatively, simply send friends the `gt-unblocker.user.js` file and let them paste it into Violentmonkey.
@@ -63,7 +63,7 @@ Violentmonkey is a free, open-source userscript manager available for Firefox on
 The easiest way is to open the raw file URL in Firefox/IronFox with Violentmonkey installed; Violentmonkey should offer to install the script:
 
 ```
-https://raw.githubusercontent.com/JanWaldhorn/greasyfork_gt/main/gt-unblocker.user.js
+https://raw.githubusercontent.com/JanWaldhorn/greasyfork_gt/refs/heads/main/gt-unblocker.user.js
 ```
 
 The script's metadata already contains `@downloadURL` and `@updateURL` pointing to this raw URL, so Violentmonkey can check for updates automatically. The repository must stay public for those update checks to work.
