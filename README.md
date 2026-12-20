@@ -9,6 +9,7 @@ GT embeds the full article as JSON in the page (`#fusion-metadata` / `Fusion.glo
 ## Features
 
 - Shows the complete article text, including paragraphs, headings, quotes, lists and images.
+- Removes GT's leftover loading skeleton/overlay between the article and "Verwandte Themen".
 - Uses the JSON already present in the page — no external requests except the article's own images.
 - Lightweight, dependency-free userscript: no jQuery, no `GM.addStyle` API, no `@require`.
 - Optional dark mode on by default (`var DARK = true;`).

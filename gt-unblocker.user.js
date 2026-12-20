@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         GT+ Unblocker (fixed)
 // @namespace    local.gt-reader
-// @version      1.0.2
+// @version      1.0.3
 // @description  Shows the full Göttinger Tageblatt article text from Fusion.globalContent (with dark mode)
 // @author       Jan Waldhorn (based on "Paywall Unblocker v2 updated" by hazuser)
 // @license      MIT
@@ -191,10 +191,38 @@
     return true;
   }
 
+  // GT leaves a 1300px-tall animated "Loading..." skeleton below the article when the
+  // paywall is bypassed. Remove it (and its wrapper) so "Verwandte Themen" follows directly.
+  function removeSkeletons() {
+    var svgs = document.querySelectorAll('svg[role="img"]');
+    for (var i = 0; i < svgs.length; i++) {
+      var svg = svgs[i];
+      var title = svg.querySelector('title');
+      if (!title || !/^loading/i.test(title.textContent || '')) continue;
+      var parent = svg.parentElement;
+      if (parent && parent.tagName === 'DIV' && parent.closest('article') && parent.children.length <= 2) {
+        var allLoader = true;
+        for (var j = 0; j < parent.children.length; j++) {
+          var c = parent.children[j];
+          if (c !== svg && !/ArticleContentLoaderstyled__Gradient/.test(c.className || '')) {
+            allLoader = false;
+            break;
+          }
+        }
+        if (allLoader) {
+          parent.remove();
+          continue;
+        }
+      }
+      svg.remove();
+    }
+  }
+
   var unlockedOnce = false;
   function tick() {
     try {
       if (unblock()) unlockedOnce = true;
+      removeSkeletons();
     } catch (err) {
       badge('GT-Fehler: ' + (err && err.message ? err.message : err), true);
       try { console.error('[GT+]', err); } catch (e) {}
