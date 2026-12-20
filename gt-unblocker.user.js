@@ -1,13 +1,15 @@
 // ==UserScript==
 // @name         GT+ Unblocker (fixed)
 // @namespace    local.gt-reader
-// @version      1.0.1
+// @version      1.0.2
 // @description  Shows the full Göttinger Tageblatt article text from Fusion.globalContent (with dark mode)
 // @author       Jan Waldhorn (based on "Paywall Unblocker v2 updated" by hazuser)
 // @license      MIT
 // @homepageURL  https://github.com/JanWaldhorn/greasyfork_gt
 // @supportURL   https://github.com/JanWaldhorn/greasyfork_gt/issues
 // @match        https://www.goettinger-tageblatt.de/*
+// @downloadURL  https://raw.githubusercontent.com/JanWaldhorn/greasyfork_gt/main/gt-unblocker.user.js
+// @updateURL    https://raw.githubusercontent.com/JanWaldhorn/greasyfork_gt/main/gt-unblocker.user.js
 // @grant        GM_addStyle
 // @run-at       document-end
 // ==/UserScript==

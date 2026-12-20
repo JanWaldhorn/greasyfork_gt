@@ -31,13 +31,13 @@ GT embeds the full article as JSON in the page (`#fusion-metadata` / `Fusion.glo
 4. Open a GT+ article URL (on `https://www.goettinger-tageblatt.de/…`) and reload it.
 5. After a moment, the full article should appear and a small dark badge at the bottom left should show `GT+ entsperrt (N Absätze)` for about four seconds.
 
-If the repository is public, you can also install by opening the raw file URL in a browser with Violentmonkey installed:
+You can also install by opening the raw file URL in a browser with Violentmonkey installed:
 
 ```
 https://raw.githubusercontent.com/JanWaldhorn/greasyfork_gt/main/gt-unblocker.user.js
 ```
 
-> The repository is currently private. Either make it public for easy raw-file installation, or share `gt-unblocker.user.js` with friends so they can paste it into Violentmonkey.
+Alternatively, simply send friends the `gt-unblocker.user.js` file and let them paste it into Violentmonkey.
 
 ## For friends: detailed install instructions
 
@@ -60,19 +60,20 @@ Violentmonkey is a free, open-source userscript manager available for Firefox on
 
 ### 3. Add the script
 
-If the repository is private, the friend needs access to the repo (or you send them the `gt-unblocker.user.js` file directly):
+The easiest way is to open the raw file URL in Firefox/IronFox with Violentmonkey installed; Violentmonkey should offer to install the script:
+
+```
+https://raw.githubusercontent.com/JanWaldhorn/greasyfork_gt/main/gt-unblocker.user.js
+```
+
+The script's metadata already contains `@downloadURL` and `@updateURL` pointing to this raw URL, so Violentmonkey can check for updates automatically. The repository must stay public for those update checks to work.
+
+Alternatively, send the friend the `gt-unblocker.user.js` file directly:
 
 1. Open the file `gt-unblocker.user.js` and copy its full contents.
 2. Open the Violentmonkey dashboard → **+** → **New script**.
 3. Replace the template with the copied code and save.
 4. Check that the script is **enabled** and that its `@match` line is `https://www.goettinger-tageblatt.de/*`.
-
-If the repository is public, simply open the raw `gt-unblocker.user.js` URL with Violentmonkey installed; it should offer to install the script. Alternatively, you can add these lines to the script metadata once the repo is public:
-
-```javascript
-// @downloadURL https://raw.githubusercontent.com/JanWaldhorn/greasyfork_gt/main/gt-unblocker.user.js
-// @updateURL   https://raw.githubusercontent.com/JanWaldhorn/greasyfork_gt/main/gt-unblocker.user.js
-```
 
 ### 4. Use it
 
